@@ -1,17 +1,21 @@
 ---
-
+// 1. Importamos el menú para la página principal
+import Navegacion from './components/Navegacion.astro';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Mi Portafolio - Inicio</title>
+</head>
+<body>
+    <Navegacion />
+
+    <main style="padding: 40px; font-family: sans-serif; text-align: center;">
+        <h1>👋 ¡Hola! Soy Sebas</h1>
+        <p>Bienvenido a mi portafolio web creado con Astro.</p>
+        <p>Usa el menú de arriba para navegar por mis secciones.</p>
+    </main>
+</body>
 </html>
