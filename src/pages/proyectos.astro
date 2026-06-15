@@ -1,5 +1,7 @@
 ---
-import Navegacion from "./components/Navegacion.astro";
+import Navegacion from './components/Navegacion.astro';
+
+import CardProyecto from './components/CardProyecto.astro';
 ---
 
 <html lang="es">
@@ -10,9 +12,33 @@ import Navegacion from "./components/Navegacion.astro";
 <body>
     <Navegacion />
 
-    <main style="padding: 20px; font-family: sans-serif;">
-        <h1>📂 Mis Proyectos</h1>
-        <p>Aquí es donde subiré mis futuros trabajos de Astro...</p>
+    <main style="padding: 40px; font-family: sans-serif; max-width: 1000px; margin: 0 auto;">
+        <h1 style="color: #2c3e50; text-align: center;">📂 Mis Proyectos</h1>
+        <p style="color: #7f8c8d; text-align: center; margin-bottom: 40px;">
+            Aquí puedes ver los trabajos que he ido desarrollando en mi aprendizaje de Astro.
+        </p>
+        
+        <div class="projects-grid">
+            <CardProyecto 
+                title="Mi primera página en Astro" 
+                description="Mi primer proyecto estático utilizando la estructura básica de Astro con HTML y estilos CSS en una sola página." 
+                url="https://github.com/sebasmza369" 
+            />
+
+            <CardProyecto 
+                title="Sistema de Gestión de Empleados" 
+                description="Una aplicación modular que utiliza componentes dinámicos y props para renderizar múltiples tarjetas de empleados de forma eficiente." 
+                url="https://github.com/sebasmza369/AstroPracticaDos" 
+            />
+        </div>
     </main>
 </body>
 </html>
+
+<style>
+    .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+    }
+</style>

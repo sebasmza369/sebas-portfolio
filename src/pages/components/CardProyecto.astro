@@ -1,0 +1,63 @@
+---
+interface Props {
+    title: string;
+    description: string;
+    url: string;
+}
+const {title, description, url} = Astro.props;
+---
+
+<div class="project-card">
+    <h3>{title}</h3>
+    <p>{description}</p>
+    <a href={url} target="_blank" rel="noopener noreferrer" class="btn-link"> Ver código en GitHub 🚀</a>
+</div>
+
+<style>
+    .project-card {
+        background-color: white;
+        border: 1px solid #e2e8f0;
+        border-radius: 8px;
+        padding: 20px;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    /* Un efecto para que la tarjeta se eleve al pasar el mouse */
+    .project-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    }
+
+    h3 {
+        color: #2c3e50;
+        margin-top: 0;
+        margin-bottom: 10px;
+        font-family: sans-serif;
+    }
+
+    p {
+        color: #4a5568;
+        font-size: 0.95rem;
+        line-height: 1.5;
+        margin-bottom: 20px;
+        font-family: sans-serif;
+    }
+
+    .btn-link {
+        display: inline-block;
+        background-color: #3498db;
+        color: white;
+        text-decoration: none;
+        padding: 8px 16px;
+        border-radius: 4px;
+        font-size: 0.9rem;
+        font-family: sans-serif;
+        font-weight: bold;
+        transition: background-color 0.2s;
+    }
+
+    .btn-link:hover {
+        background-color: #2980b9;
+    }
+</style>
