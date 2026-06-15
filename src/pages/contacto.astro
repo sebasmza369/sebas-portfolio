@@ -1,18 +1,169 @@
 ---
-import Navegacion from "./components/Navegacion.astro";
+import Navegacion from './components/Navegacion.astro';
 ---
 
 <html lang="es">
 <head>
     <meta charset="utf-8" />
-    <title>Contacto</title>
+    <title>Contacto - Mi Portafolio</title>
 </head>
 <body>
     <Navegacion />
 
-    <main style="padding: 20px; font-family: sans-serif;">
-        <h1>📧 Contacto</h1>
-        <p>Aquí es donde podrás contactar conmigo...</p>
+    <main class="contact-container">
+        <h1>Let's work together! 🚀</h1>
+        <p class="subtitle">Si tienes un proyecto en mente o quieres charlar sobre programación, ¡escríbeme!</p>
+
+        <div class="contact-grid">
+                <div class="social-box">
+                    <h2>Mis Redes</h2>
+                    <p>También puedes encontrarme en estas plataformas:</p>
+                    <div class="social-links">
+                        <a href="https://github.com/sebasmza369" target="_blank" rel="noopener noreferrer" class="social-btn github">
+                            GitHub
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn linkedin">
+                            LinkedIn
+                        </a>
+                </div>
+            </div>
+           
+            <form class="contact-form" action="#" method="POST">
+                <h2>Envíame un mensaje</h2>
+                
+                <div class="form-group">
+                    <label for="name">Nombre</label>
+                    <input type="text" id="name" name="name" required placeholder="Tu nombre..." />
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" name="email" required placeholder="tu@email.com" />
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Cuéntame sobre tu proyecto..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Enviar Mensaje</button>
+            </form>
+        </div>
     </main>
 </body>
 </html>
+
+<style>
+    .contact-container {
+        padding: 40px 20px;
+        font-family: sans-serif;
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    h1, h2 {
+        color: #2c3e50;
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .subtitle {
+        text-align: center;
+        color: #7f8c8d;
+        margin-bottom: 40px;
+    }
+
+    .contact-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 40px;
+    }
+
+    /* Estilos de las Redes */
+    .social-box {
+        background-color: #f8fafc;
+        padding: 30px;
+        border-radius: 8px;
+        border: 1px solid #e2e8f0;
+    }
+
+    .social-links {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .social-btn {
+        display: block;
+        text-align: center;
+        padding: 12px;
+        border-radius: 6px;
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        transition: opacity 0.2s;
+    }
+
+    .social-btn:hover {
+        opacity: 0.9;
+    }
+
+    .github { background-color: #24292e; }
+    .linkedin { background-color: #0077b5; }
+
+    /* Estilos del Formulario */
+    .contact-form {
+        background-color: white;
+        padding: 30px;
+        border-radius: 8px;
+        border: 1px solid #e2e8f0;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    }
+
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 8px;
+        color: #4a5568;
+        font-weight: 600;
+        font-size: 0.9rem;
+    }
+
+    input, textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        font-size: 1rem;
+        box-sizing: border-box;
+    }
+
+    input:focus, textarea:focus {
+        outline: none;
+        border-color: #3498db;
+    }
+
+    .submit-btn {
+        background-color: #3498db;
+        color: white;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 6px;
+        font-size: 1rem;
+        font-weight: bold;
+        cursor: pointer;
+        width: 100%;
+        transition: background-color 0.2s;
+    }
+
+    .submit-btn:hover {
+        background-color: #2980b9;
+    }
+</style>
